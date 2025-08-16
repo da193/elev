@@ -8,7 +8,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Site dédié à l'agriculture et l'élevage : guides, produits et pratiques durables.">
     <title>AgriÉlevage - Accueil</title>
-    
+    lin
+
+
     <style>
         /* Réinitialisation */
         * {
